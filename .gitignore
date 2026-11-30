@@ -60,4 +60,7 @@ facebook_marketplace_top_10/
 download_facebook_packages.py
 build_facebook_packages_9_novos.py
 build_top10_marketplace.py
+generate_meta_catalog_csv.py
+meta_catalog_*.csv
+!public/meta_catalog_feed.csv
 
